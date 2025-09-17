@@ -12,3 +12,6 @@ function getHumanChoice() {
   const userChoice = prompt('"Rock", "Paper", "Scissors": ').toLowerCase();
   return userChoice;
 }
+
+let humanScore = 0;
+let computerScore = 0;
