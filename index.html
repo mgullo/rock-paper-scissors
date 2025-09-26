@@ -6,7 +6,25 @@
     <title>Rock, Paper, Scissors</title>
   </head>
   <body>
-    <h1>Rock, Paper, Scissors</h1>
+    <div id="playItems">
+      <h1>Rock, Paper, Scissors</h1>
+      <button id="rock" value="rock">Rock</button>
+      <button class="" id="paper" value="paper">Paper</button>
+      <button id="scissors" value="scissors">Scissors</button>
+      <button style="background-color: red; color: white" id="reset">
+        RESET
+      </button>
+    </div>
+
+    <div id="scoresDisplayContainer">
+      <h3 id="scoresDisplay">Scores</h3>
+      <p id="playerScoreDisplay">
+        Player: <span id="playerScoreCounter">0</span>
+      </p>
+      <p id="computerScoreDisplay">
+        Computer: <span id="computerScoreCounter">0</span>
+      </p>
+    </div>
     <script src="app.js"></script>
   </body>
 </html>
